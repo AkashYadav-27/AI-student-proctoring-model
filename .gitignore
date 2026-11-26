@@ -1,0 +1,24 @@
+# Virtual environments
+venv/
+proctor_env/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+
+# Large downloaded YOLO weights
+yolov8n.pt
+
+# Generated files
+.DS_Store
